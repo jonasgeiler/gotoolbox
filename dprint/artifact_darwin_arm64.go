@@ -5,8 +5,8 @@ package main
 //goland:noinspection GoSnakeCaseUsage
 const (
 	ArtifactCacheName          = "dprint-v" + Version + "-darwin-arm64"
-	ArtifactDownloadURL        = "https://github.com/dprint/dprint/releases/download/0.66.0/dprint-aarch64-apple-darwin.zip"
-	ArtifactSHA256Digest       = "458ea1e73b12c040ce3faee82bf5ddc8bfd8e0db66754a5dc355b7e50b9aa79e"
+	ArtifactDownloadURL        = "https://github.com/dprint/dprint/releases/download/0.66.1/dprint-aarch64-apple-darwin.zip"
+	ArtifactSHA256Digest       = "7e63bdaab0aca2e806351301a838e7207b45f7466588aa0568ddd3609c6f4564"
 	ArtifactCacheName_glibc    = ""
 	ArtifactDownloadURL_glibc  = ""
 	ArtifactSHA256Digest_glibc = ""
