@@ -5,8 +5,8 @@ package main
 //goland:noinspection GoSnakeCaseUsage
 const (
 	ArtifactCacheName          = "dprint-v" + Version + "-windows-arm64-msvc"
-	ArtifactDownloadURL        = "https://github.com/dprint/dprint/releases/download/0.65.0/dprint-aarch64-pc-windows-msvc.zip"
-	ArtifactSHA256Digest       = "350e2e9c021f5f034796de9330a665346d50b72de892d04bb85db0d073b39112"
+	ArtifactDownloadURL        = "https://github.com/dprint/dprint/releases/download/0.66.0/dprint-aarch64-pc-windows-msvc.zip"
+	ArtifactSHA256Digest       = "02189d20f9ca258bea28e9f2c116210cb33e1eed7df281090868912ba341bc83"
 	ArtifactCacheName_glibc    = ""
 	ArtifactDownloadURL_glibc  = ""
 	ArtifactSHA256Digest_glibc = ""
