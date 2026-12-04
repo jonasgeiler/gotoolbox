@@ -8,8 +8,8 @@ import (
 
 const (
 	ArtifactCacheName         = "goreleaser-v" + Version + "-windows-386"
-	ArtifactDownloadURL       = "https://github.com/goreleaser/goreleaser/releases/download/v2.20.3/goreleaser_Windows_i386.zip"
-	ArtifactSHA256Digest      = "43d98e7dfdc4ca572f0264167ad4e2304d834d3869c7b48e1d7897f11fd4d499"
+	ArtifactDownloadURL       = "https://github.com/goreleaser/goreleaser/releases/download/v2.20.4/goreleaser_Windows_i386.zip"
+	ArtifactSHA256Digest      = "f9512350b15894cd09a12769b64d2a767fd4fee14185096ef1675bbd13102415"
 	ArtifactArchiveFormat     = gotoolbox.ZipArchive
 	ArtifactInArchiveFilePath = "goreleaser.exe"
 )
