@@ -5,8 +5,8 @@ package main
 //goland:noinspection GoSnakeCaseUsage
 const (
 	ArtifactCacheName          = "dprint-v" + Version + "-android-arm64"
-	ArtifactDownloadURL        = "https://github.com/dprint/dprint/releases/download/0.66.2/dprint-aarch64-linux-android.zip"
-	ArtifactSHA256Digest       = "1987a496827e8343d2cf918727108f2be340b7b32a9bcc37f8f4151ca420e8bc"
+	ArtifactDownloadURL        = "https://github.com/dprint/dprint/releases/download/0.66.3/dprint-aarch64-linux-android.zip"
+	ArtifactSHA256Digest       = "c8d3f06403165df3b95cace31efa2149667aa93ab8770134bad47ade46dcba01"
 	ArtifactCacheName_glibc    = ""
 	ArtifactDownloadURL_glibc  = ""
 	ArtifactSHA256Digest_glibc = ""

@@ -8,7 +8,7 @@ const (
 	ArtifactDownloadURL        = ""
 	ArtifactSHA256Digest       = ""
 	ArtifactCacheName_glibc    = "dprint-v" + Version + "-linux-riscv64-glibc"
-	ArtifactDownloadURL_glibc  = "https://github.com/dprint/dprint/releases/download/0.66.2/dprint-riscv64gc-unknown-linux-gnu.zip"
-	ArtifactSHA256Digest_glibc = "137410258c9eb2b213da60d31efdf53e564bda30cf72cb3b429e02d07bfffa30"
+	ArtifactDownloadURL_glibc  = "https://github.com/dprint/dprint/releases/download/0.66.3/dprint-riscv64gc-unknown-linux-gnu.zip"
+	ArtifactSHA256Digest_glibc = "5385b4a0b83edad15572db9c8b981a4ff5cbce4efb9a2107b38c778d8f35260b"
 	ArtifactInArchiveFilePath  = "dprint"
 )
