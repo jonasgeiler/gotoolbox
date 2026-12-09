@@ -8,8 +8,8 @@ import (
 
 const (
 	ArtifactCacheName         = "golangci-lint-v" + Version + "-linux-ppc64le"
-	ArtifactDownloadURL       = "https://github.com/golangci/golangci-lint/releases/download/v2.15.0/golangci-lint-" + Version + "-linux-ppc64le.tar.gz"
-	ArtifactSHA256Digest      = "14df8d543f92937ddf2889d3c1fa44277e6c774c6a75354ecc81cf1204b4b7b8"
+	ArtifactDownloadURL       = "https://github.com/golangci/golangci-lint/releases/download/v2.16.0/golangci-lint-" + Version + "-linux-ppc64le.tar.gz"
+	ArtifactSHA256Digest      = "a0de0501a5b98f77f36df135649100ca2a407cebfae1e905e776f9f3dc437d93"
 	ArtifactArchiveFormat     = gotoolbox.TarGzipArchive
 	ArtifactInArchiveFilePath = "golangci-lint-" + Version + "-linux-ppc64le/golangci-lint"
 )
