@@ -8,8 +8,8 @@ import (
 
 const (
 	ArtifactCacheName         = "goreleaser-v" + Version + "-darwin-amd64"
-	ArtifactDownloadURL       = "https://github.com/goreleaser/goreleaser/releases/download/v2.20.5/goreleaser_Darwin_x86_64.tar.gz"
-	ArtifactSHA256Digest      = "d2d2e8431681a97f9ea4fa6d260c090f24e3ffb7b332ab06460b49ee69cf9dd0"
+	ArtifactDownloadURL       = "https://github.com/goreleaser/goreleaser/releases/download/v2.20.6/goreleaser_Darwin_x86_64.tar.gz"
+	ArtifactSHA256Digest      = "64c2561f29dd66931444e6ffbf83db00b64c7993ea03b9080c7840f94957a3e8"
 	ArtifactArchiveFormat     = gotoolbox.TarGzipArchive
 	ArtifactInArchiveFilePath = "goreleaser"
 )
