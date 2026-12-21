@@ -5,10 +5,10 @@ package main
 //goland:noinspection GoSnakeCaseUsage
 const (
 	ArtifactCacheName          = "dprint-v" + Version + "-linux-loong64-musl"
-	ArtifactDownloadURL        = "https://github.com/dprint/dprint/releases/download/0.67.1/dprint-loongarch64-unknown-linux-musl.zip"
-	ArtifactSHA256Digest       = "da1f0ff0669842d35c58821af080c45454f43937ee08dc0cebabe6b30b006e17"
+	ArtifactDownloadURL        = "https://github.com/dprint/dprint/releases/download/0.67.2/dprint-loongarch64-unknown-linux-musl.zip"
+	ArtifactSHA256Digest       = "e1d921876e6a335a449c7c26746660339dcacf04cce2f130a0f9cad2f4e9faab"
 	ArtifactCacheName_glibc    = "dprint-v" + Version + "-linux-loong64-glibc"
-	ArtifactDownloadURL_glibc  = "https://github.com/dprint/dprint/releases/download/0.67.1/dprint-loongarch64-unknown-linux-gnu.zip"
-	ArtifactSHA256Digest_glibc = "eba01dab03f9f9b65cc188d31c66e04b054b919f999bc33ada6d345ed1c30cc9"
+	ArtifactDownloadURL_glibc  = "https://github.com/dprint/dprint/releases/download/0.67.2/dprint-loongarch64-unknown-linux-gnu.zip"
+	ArtifactSHA256Digest_glibc = "266f7879ef45c525b58c564c2a73f6edfdfecdf8cffddb34ca18178fc34a6180"
 	ArtifactInArchiveFilePath  = "dprint"
 )
