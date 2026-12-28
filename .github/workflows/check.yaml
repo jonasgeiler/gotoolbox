@@ -40,6 +40,6 @@ jobs:
           echo "DPRINT_VERSION=${dprint_version}" >> "${GITHUB_ENV}"
 
       - name: Run dprint check
-        uses: dprint/check@9cb3a2b17a8e606d37aae341e49df3654933fc23 # v2.3
+        uses: dprint/check@55ff67cb6b7a470bc648d6f898a8ab820d1bff05 # v2.8
         with:
           dprint-version: ${{ env.DPRINT_VERSION }}
